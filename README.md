@@ -2,7 +2,7 @@
 
 An Excel-based churn analysis of a telecom customer base: data preparation, segmentation, and churn-reason breakdown.
 
-**Workbook:** `1_1_data_preparation.xlsx`
+**Workbook:** `databel_churn_analysis.xlsx`
 
 ---
 
