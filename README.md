@@ -129,7 +129,7 @@ Top individual reasons: *Competitor made better offer* (303), *Competitor had be
 
 ## How to Use
 
-1. Open `1_1_data_preparation.xlsx` in Excel.
+1. Open `databel_churn_analysis.xlsx` in Excel.
 2. Review `Overview` for headline KPIs, then `Churn Analysis` and `Customer Pivots` for detail.
 3. To refresh pivots after changing data: **Data → Refresh All**.
 4. To extend the analysis, build new pivots from the `Databel - Customer` table (`Churned` as the value field, averaged).
